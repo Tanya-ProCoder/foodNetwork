@@ -1,0 +1,76 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Quicksand', sans-serif;
+}
+body{
+    height: 100vh;
+    width: 100%;
+}
+.container{
+    position: relative;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px 10px;
+}
+.contact-box{
+    max-width: 850px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background-color: #fff;
+    box-shadow: 0px 0px 19px 5px rgba(0, 0, 0, 0.19);
+    border-radius: 2%;
+}
+.left{
+    background: no-repeat center;
+    background-size: cover;
+    height: 100%;
+}
+.right{
+    padding: 5px 10px;
+}
+h3{
+    position: relative;
+    padding: 0 0 10px;
+    margin-bottom: 10px;
+}
+.field{
+    width: 100%;
+    border: 2px solid #000000;
+    outline: none;
+    background-color: rgb(201, 199, 199);
+    padding: 0.5rem 1rem;
+    font-size: 1.1rem;
+    margin-bottom: 22px;
+    transform: .3s;
+}
+.field:hover{
+    background-color: #343434;
+}
+textarea{
+    min-height: 150px;
+}
+.btn{
+    width: 100%;
+    padding: 0.5rem 1rem;
+    background-color: #795bc0;
+    font-size: 1.1rem;
+    border: none;
+    cursor: pointer;
+    transform: .3s;
+}
+.btn:hover{
+    background-color: #cc2e66;
+    color: rgb(201, 199, 199);
+}
+.field:focus{
+    border: 2px solid rgb(44, 44, 85);
+    background-color: #fff;
+}
